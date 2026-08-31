@@ -1,0 +1,69 @@
+/* Page Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f4f7;
+    margin: 0;
+    padding: 30px;
+    color: #333;
+}
+
+/* Profile Card */
+.profile-card {
+    max-width: 700px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 30px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+}
+
+/* Main Heading */
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Section Headings */
+h2 {
+    margin-top: 25px;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 8px;
+}
+
+/* Paragraphs */
+p {
+    line-height: 1.6;
+}
+
+/* Skills List */
+ul {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* Email Link */
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    .profile-card {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+}
